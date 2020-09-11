@@ -5,4 +5,4 @@ Django application for Kasetsart University online polls
 
 [Requirements](https://github.com/mark47546/ku-polls/wiki/Requirements)
 
-[Iteration1 plans]
+[Iteration1 Plans](https://github.com/mark47546/ku-polls/wiki/Iteration1-Plans)
